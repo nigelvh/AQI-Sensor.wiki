@@ -29,6 +29,6 @@ The device will remain in Access Point mode for 10 minutes, after which it will 
 # Recovery Network
 As an alternative to the device's Access Point mode which is only enabled during initial config, or if the configured WiFi network is not available, the device checks for the presence of the recovery network at every boot.
 
-In this mode you will need to configure a WiFi access point with the network name and password. These values match what is used for Access Point mode, so to use the same example, you would configure your network with the name `NVH_AQI`, and the password `NVHAQIA1B2C3`.
+In this mode you will need to configure a WiFi access point with the network name and password. These values match what is used for Access Point mode, to use the same example, you would configure your network with the name `NVH_AQI`, and the password `NVHAQIA1B2C3`.
 
 If a network matching this configuration is not found, the device proceeds with normal boot.
