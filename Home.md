@@ -1,4 +1,4 @@
-This page describes the setup process for the AQI sensor assuming the stock firmware has been loaded to the device.
+This page describes the setup process and boot sequence for the AQI sensor assuming the stock firmware has been loaded to the device.
 
 # Normal Boot Sequence
 At power-on, the AQI sensor will step through a series of modes to enable initial setup or recovery of the sensor device. The user can see what mode the system is in based on the multicolor LED on the device.
