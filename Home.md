@@ -19,6 +19,8 @@ The device will attempt to connect to the configured WiFi network for normal ope
 
 The device has finished booting and has connected to the normal WiFi network. The light will be solid Green for a few seconds before turning off. The light will remain off during normal operation. If during normal operation WiFi connectivity is lost for more than 15 minutes, the system will reboot and begin the boot sequence again.
 
+During normal operation the device will upload the JSON encoded sensor data once per minute to the configured server. The data can additionally be viewed via the device's built in web page by browsing to your device's IP address on your network.
+
 # Access Point Mode - Blinking Orange Light
 When the device does not have a saved configuration with a WiFi network to connect to, the boot sequence will be modified to allow initial configuration and the device will create a WiFi network for the user to connect to for initial configuration.
 
