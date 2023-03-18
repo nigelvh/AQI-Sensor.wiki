@@ -1,5 +1,8 @@
 This page describes the setup process and boot sequence for the AQI sensor assuming the stock firmware has been loaded to the device.
 
+# Setup Web Page
+When the device is operating, it is accessible via a simple web interface. The Setup page allows for configuration of the WiFi network parameters, rebooting the device, or resetting the device to factory default configuration. Any submissions made on the Setup page require entering the six character string included on the Password label with the device as the Setup Password.
+
 # Normal Boot Sequence
 At power-on, the AQI sensor will step through a series of modes to enable initial setup or recovery of the sensor device. The user can see what mode the system is in based on the multicolor LED on the device.
 
@@ -21,10 +24,14 @@ The device has finished booting and has connected to the normal WiFi network. Th
 
 During normal operation the device will upload the JSON encoded sensor data once per minute to the configured server. The data can additionally be viewed via the device's built in web page by browsing to your device's IP address on your network.
 
+Under normal operation when connected to an external WiFi network (the device is not in Access Point mode) the device will use a DHCP assigned network address. You may assign a static DHCP lease to the device if desired, which is left as an exercise to the reader.
+
 # Access Point Mode - Blinking Orange Light
 When the device does not have a saved configuration with a WiFi network to connect to, the boot sequence will be modified to allow initial configuration and the device will create a WiFi network for the user to connect to for initial configuration.
 
 The name of the WiFi network the device creates will be `NVH_AQI`, and the password will be `NVHAQI` plus the six character string included on the Password label with the device. For example if the six character string was `A1B2C3`, the WiFi password would be `NVHAQIA1B2C3`.
+
+In Access Point mode, the device will use `192.168.42.1` as its IP address.
 
 The device will remain in Access Point mode for 10 minutes, after which it will reboot and try again.
 
